@@ -1,0 +1,8 @@
+intent_name: Password Reset
+allowed_endpoints:
+  - /api/v1/auth/reset-password
+allowed_methods:
+  - POST
+database_access:
+  - UPDATE: User password
+network_calls_allowed: false
